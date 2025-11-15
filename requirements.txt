@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+requests
+pydantic
+jinja2
+pyautogui
+selenium
+openai
+python-dotenv
+PyQt5

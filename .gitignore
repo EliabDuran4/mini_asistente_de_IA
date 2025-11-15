@@ -1,0 +1,14 @@
+# Entornos y claves privadas
+.env
+*.env
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Archivos temporales
+.DS_Store
+*.log
+
